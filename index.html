@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Toko Ikram | Premium Store</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: #000;
+      color: #f0f0f0;
+      padding: 20px;
+    }
+
+    header {
+      text-align: center;
+      padding: 30px 0;
+      background: linear-gradient(135deg, #000, #111);
+      border-bottom: 2px solid #d4af37;
+      margin-bottom: 30px;
+      border-radius: 12px;
+    }
+
+    h1 {
+      font-size: 2.4rem;
+      background: linear-gradient(to right, #d4af37, #f9d71c);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      text-shadow: 0 2px 8px rgba(212, 175, 55, 0.2);
+    }
+
+    .subtitle {
+      margin-top: 8px;
+      color: #aaa;
+      font-size: 1.1rem;
+    }
+
+    .produk-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 25px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .produk {
+      background: #0a0a0a;
+      border: 1px solid #222;
+      border-radius: 16px;
+      overflow: hidden;
+      transition: all 0.3s ease;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.6);
+    }
+
+    .produk:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 30px rgba(212, 175, 55, 0.3);
+      border-color: #d4af37;
+    }
+
+    .produk img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      background: #111;
+    }
+
+    .produk-content {
+      padding: 20px;
+    }
+
+    .produk h3 {
+      color: #fff;
+      margin-bottom: 8px;
+      font-size: 1.4rem;
+    }
+
+    .harga {
+      color: #d4af37;
+      font-weight: bold;
+      font-size: 1.3rem;
+      margin: 8px 0;
+    }
+
+    .deskripsi {
+      color: #bbb;
+      font-size: 0.95rem;
+      line-height: 1.5;
+      margin: 12px 0;
+    }
+
+    .btn-whatsapp {
+      display: inline-block;
+      width: 100%;
+      padding: 12px;
+      background: #25D366;
+      color: white;
+      text-align: center;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: background 0.3s;
+      margin-top: 10px;
+      border: 2px solid #25D366;
+    }
+
+    .btn-whatsapp:hover {
+      background: #128C7E;
+      transform: scale(1.03);
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 50px;
+      padding: 20px;
+      color: #666;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 600px) {
+      .produk-container {
+        grid-template-columns: 1fr;
+      }
+      h1 {
+        font-size: 1.8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>✨ TOKO IKRAM</h1>
+    <div class="subtitle">Premium Products • Fast Response • Trusted Seller</div>
+  </header>
+
+  <div class="produk-container">
+
+    <!-- Produk 1 -->
+    <div class="produk">
+      <img src="https://i.ibb.co.com/67XMGJYN/PUBG-3-BY-NINJA-3-0.jpg/4n1qCgWJll/400x300/111/ffffff?text=Laptop+Gaming" alt="Laptop Gaming">
+      <div class="produk-content">
+        <h3>Laptop Gaming RTX 4060</h3>
+        <div class="harga">Rp 15.500.000</div>
+        <div class="deskripsi">
+          Laptop gaming terbaru dengan RTX 4060, RAM 16GB, SSD 1TB. Cocok untuk editing & gaming berat.
+        </div>
+        <a href="https://wa.me/6281327855627?text=Halo%20min,%20saya%20mau%20pesan%20Laptop%20Gaming!" 
+           class="btn-whatsapp" target="_blank">
+          <i class="fab fa-whatsapp"></i> Pesan Sekarang
+        </a>
+      </div>
+    </div>
+
+    <!-- Produk 2 -->
+    <div class="produk">
+      <img src="https://i.ibb.co.com/67XMGJYN/PUBG-3-BY-NINJA-3-0.jpg/4n1qCgWJ/400x300/111/ffffff?text=Smartphone" alt="Smartphone">
+      <div class="produk-content">
+        <h3>Smartphone Flagship 2025</h3>
+        <div class="harga">Rp 6.200.000</div>
+        <div class="deskripsi">
+          Kamera 200MP, baterai 5000mAh, chipset terbaru. Desain premium dengan layar 120Hz.
+        </div>
+        <a href="https://wa.me/6281327855627?text=Halo%20min,%20saya%20mau%20pesan%20Smartphone!" 
+           class="btn-whatsapp" target="_blank">
+          <i class="fab fa-whatsapp"></i> Pesan Sekarang
+        </a>
+      </div>
+    </div>
+
+    <!-- Produk 3 -->
+    <div class="produk">
+      <img src="https://i.ibb.co.com/67XMGJYN/PUBG-3-BY-NINJA-3-0.jpg/4n1qCgWJ/400x300/111/ffffff?text=Headset" alt="Headset Gaming">
+      <div class="produk-content">
+        <h3>Headset Gaming RGB</h3>
+        <div class="harga">Rp 450.000</div>
+        <div class="deskripsi">
+          Suara surround 7.1, mic noise-canceling, nyaman dipakai 8 jam nonstop.
+        </div>
+        <a href="https://wa.me/6281327855627?text=Halo%20min,%20saya%20mau%20pesan%20Headset!" 
+           class="btn-whatsapp" target="_blank">
+          <i class="fab fa-whatsapp"></i> Pesan Sekarang
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+  <footer>
+    &copy; 2025 Toko Ikram. All rights reserved.
+  </footer>
+
+</body>
+</html>
